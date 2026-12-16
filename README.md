@@ -16,8 +16,9 @@ Report and Presentation: Write a clear project report summarizing your key findi
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
+   git clone https://github.com/VARANE-MKENDA/customer_trends_data-analysis.git
+   cd customer_trends_data_analysis
+   
    ```
 2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
 
